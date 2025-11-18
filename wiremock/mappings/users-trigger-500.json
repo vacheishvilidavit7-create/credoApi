@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/users",
+    "queryParameters": {
+      "trigger": { "equalTo": "500" }
+    }
+  },
+  "response": {
+    "status": 500,
+    "jsonBody": {"error": "Internal server error"}
+  }
+}
